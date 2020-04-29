@@ -1,1 +1,1 @@
-Welcome to the CppNet wiki!
+你好，有缘人。
